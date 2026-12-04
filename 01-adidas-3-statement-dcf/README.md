@@ -1,6 +1,6 @@
 # adidas AG — Three-Statement Model & DCF
 
-**Status:** in progress (Phase 3 of 8: assumptions)
+**Status:** in progress (Phase 5 of 8: balance sheet and cash flow forecast)
 **Currency / basis:** € millions, IFRS · **History:** FY2023–FY2025 · **Forecast:** FY2026E–FY2030E
 
 ## Why adidas
@@ -44,8 +44,8 @@ Questions the model will answer:
 
 - [x] Phase 1 — Template, colour code, checks
 - [x] Phase 2 — Historical statements standardized (FY2023–25)
-- [ ] Phase 3 — Assumptions
-- [ ] Phase 4 — Income statement forecast
+- [x] Phase 3 — Assumptions
+- [x] Phase 4 — Income statement forecast
 - [ ] Phase 5 — Balance sheet and cash flow forecast
 - [ ] Phase 6 — Normalized EBITDA and scenarios
 - [ ] Phase 7 — DCF and sensitivity
